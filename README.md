@@ -1,5 +1,13 @@
 # Meander counting tables and proofs
 
+## Open and closed meanders through 70 crossings
+
+The open table gives the number of connected roads at each crossing count from 0 to 70. The same release includes a fresh calculation of the 35 known positive closed orders through 70 crossings.
+
+[Article and permanent archive](https://doi.org/10.5281/zenodo.24706133) · [Complete table](open-and-closed-through-70.tsv) · [Verification programs and data](https://github.com/Kimargin8/meander-counting-tables/releases/tag/ordinary-70-v1.0.0) · [Counting conventions and file guide](OPEN-AND-CLOSED-THROUGH-70.md)
+
+## November 2026 collection
+
 **Iaroslav Argunov · Version 1.0.0 · 23 November 2026**
 
 [Complete source, checks and data](meander-counting-tables-v1.0.0.zip) · [File checksums](SHA256SUMS) · [Licensing and sources](NOTICE.md)
