@@ -1,5 +1,11 @@
 # Meander counting tables and proofs
 
+## Open and closed meanders through 72 crossings
+
+Version 1.1.0 extends the ordinary open table to every crossing count from 0 through 72. There are **6295638821453061860297698392482626** open meanders with 72 crossings, or **3147819410726530930922531735508602** up to reflection. The entry for 71 crossings follows from the known closed number at order 36.
+
+[Article and permanent archive](https://doi.org/10.5281/zenodo.24728263) · [Complete table](open-and-closed-through-72.tsv) · [Verification files](https://github.com/Kimargin8/meander-counting-tables/releases/tag/ordinary-72-v1.1.0) · [Counting conventions and file guide](OPEN-AND-CLOSED-THROUGH-72.md)
+
 ## Open and closed meanders through 70 crossings
 
 The open table gives the number of connected roads at each crossing count from 0 to 70. The same release includes a fresh calculation of the 35 known positive closed orders through 70 crossings.
