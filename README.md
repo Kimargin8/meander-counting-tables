@@ -1,5 +1,11 @@
 # Meander counting tables and proofs
 
+## Open and closed meanders through 74 crossings
+
+Version 1.2.0 gives **70493493972673893109757133700946888** ordinary connected open meanders on 74 crossings, or **35246746986336946557995705769739347** classes under reflection. The table includes all 75 crossing numbers from 0 through 74. The odd count at 73 follows from the closed enumeration of Efthimios Alepis. A separate first-bridge calculation predicted the new even count modulo eight.
+
+[Article and permanent archive](https://doi.org/10.5281/zenodo.24779654) · [Complete table](open-and-closed-through-74.tsv) · [Verification files](https://github.com/Kimargin8/meander-counting-tables/releases/tag/ordinary-74-v1.2.0) · [File guide](OPEN-AND-CLOSED-THROUGH-74.md)
+
 ## Open and closed meanders through 72 crossings
 
 Version 1.1.0 extends the ordinary open table to every crossing count from 0 through 72. There are **6295638821453061860297698392482626** open meanders with 72 crossings, or **3147819410726530930922531735508602** up to reflection. The entry for 71 crossings follows from the known closed number at order 36.
