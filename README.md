@@ -1,5 +1,11 @@
 # Meander counting tables and proofs
 
+## Open meanders through 77 crossings and the closed meandric number of order 39
+
+There are **791189223237006680837273982133035696** connected open meanders with 76 crossings and **3321088044983594844981377728200226168** closed meanders of order 39 (78 crossings). The latter is also the open count at 77 crossings. The table identifies the earlier result of Efthimios Alepis used at 75 crossings. An independent traversal modulo 181 checked all nine integer components in the final three sectors.
+
+[Preprint and permanent archive](https://doi.org/10.5281/zenodo.24846193) · [Table](open77-closed39.tsv) · [Verification files](https://github.com/Kimargin8/meander-counting-tables/releases/tag/ordinary-77-v1.3.0) · [File guide](OPEN77-CLOSED39.md)
+
 ## Open and closed meanders through 74 crossings
 
 Version 1.2.0 gives **70493493972673893109757133700946888** ordinary connected open meanders on 74 crossings, or **35246746986336946557995705769739347** classes under reflection. The table includes all 75 crossing numbers from 0 through 74. The odd count at 73 follows from the closed enumeration of Efthimios Alepis. A separate first-bridge calculation predicted the new even count modulo eight.
